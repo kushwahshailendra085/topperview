@@ -1,0 +1,10 @@
+
+{
+  "name": "Topper View",
+  "description": "A comprehensive educational platform for competitive exams featuring courses, mock tests, and current affairs with a robust subscription model.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

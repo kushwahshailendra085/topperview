@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topper View - Apni Taiyarii</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "react-router-dom": "https://esm.sh/react-router-dom@7.1.5",
+    "firebase/app": "https://esm.sh/firebase@11.0.2/app",
+    "firebase/auth": "https://esm.sh/firebase@11.0.2/auth",
+    "firebase/firestore": "https://esm.sh/firebase@11.0.2/firestore",
+    "firebase/analytics": "https://esm.sh/firebase@11.0.2/analytics",
+    "lucide-react": "https://esm.sh/lucide-react@0.469.0",
+    "recharts": "https://esm.sh/recharts@2.15.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "firebase/": "https://esm.sh/firebase@^12.8.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-[#f8f9fa] font-['Poppins']">
+  <div id="root">
+    <div class="flex flex-col items-center justify-center h-screen">
+      <div class="w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
+      <p class="mt-4 text-blue-600 font-bold">Topper View लोड हो रहा है...</p>
+    </div>
+  </div>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script type="text/babel" data-presets="react,typescript" data-type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
